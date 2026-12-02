@@ -9,3 +9,6 @@ assets-original/
 .env*
 *.log
 .original-*
+
+.vercel
+.env*
