@@ -1,0 +1,18 @@
+{
+  "site": "dramanon",
+  "industry": "theatre-based-corporate-learning",
+  "style": {
+    "primary": "#18 Cinematic Scrollytelling",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#64 Full-Bleed Image Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "fonts": ["Fraunces"],
+  "palette": ["#B8532E", "#E8A33D", "#F6F1E7", "#211D18"],
+  "hero": "full-bleed original theatre GIF under a split kinetic headline, terracotta proscenium header and deep cinematic vignette",
+  "sections": ["cinematic hero", "offset group manifesto", "interactive approach stage", "three delivery format cards", "portrait-led team switcher", "case study triptych", "asymmetric gallery", "compact contact stage"],
+  "motifs": ["theatrical proscenium arch", "split mask geometry from the original logo", "stage spotlight"],
+  "components": ["ApproachSwitcher", "TeamSwitcher", "GalleryLightbox", "TiltCard", "ScrollScene"],
+  "header": "sticky, original mask logo left, sentence-case navigation right",
+  "footer": "compact single-row dark stage footer"
+}
